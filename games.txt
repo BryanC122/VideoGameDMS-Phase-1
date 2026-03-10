@@ -1,0 +1,20 @@
+1,Elden Ring,Soulslike,60,120,2022
+2,Halo Infinite,FPS,0,80,2021
+3,Stardew Valley,Simulation,15,200,2016
+4,Minecraft,Sandbox,27,500,2011
+5,Dragon Quest 11,RPG,40,150,2017
+6,Fortnite,Battle Royale,0,200,2017
+7,Skyrim,RPG,40,150,2011
+8,Overwatch 2,FPS,0,90,2022
+9,Animal Crossing New Horizons,Simulation,60,160,2020
+10,TLOZ Breath of the Wild,Open World,60,140,2018
+11,Metroid Dread,Metroidvania,60,20,2021
+12,Hollow Knight,Metroidvania,15,60,2017
+13,Dark Souls,Soulslike,40,80,2011
+14,Cyberpunk 2077,Open World,60,70,2020
+15,Super Mario Bros. Wonder,Platformer,60,210,2019
+16,Portal 2,Puzzle,10,30,2011
+17,God of War,Action,50,60,2018
+18,Resident Evil 7,Horror,40,20,2017
+19,Among Us,Party,5,50,2018
+20,Fire Emblem: Three Houses,RPG,60,150,2019
